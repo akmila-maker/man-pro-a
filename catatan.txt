@@ -2,3 +2,4 @@ catatan fork
 ==============
 1. cari repo
 2. klik fork
+3. sync fork
